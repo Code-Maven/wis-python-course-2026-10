@@ -225,6 +225,31 @@ Dead-line: 2026.12.01 12:00
 
 ## Day 7
 
+* https://duckduckgo.com/
+* https://noai.duckduckgo.com/
+* https://python.org.il/
+* https://live.code-maven.com/
+* https://paleobiodb.org/#/
+* https://paleobiodb.org/navigator/
+* [Synthetic scars presentation](https://ai.code-maven.com/synthetic-scars-giving-autonomous-ai-agents-the-battle-tested-memory-of-a-senior-engineer)
+* [Synthetic scars](https://syntheticscars.org/)
+* [Anthropic skills](https://github.com/anthropics/skills/)
+* [grill-me by mattpocock](https://www.skills.sh/mattpocock/skills/grill-me)
+* Several "awesome" lists
+    * [Awesome skills by theneoai](https://github.com/theneoai/awesome-skills)
+    * [Awesome skills](https://github.com/awesome-skills/)
+    * [LLM Security](https://github.com/LLMSecurity/awesome-agent-skills-security)
+
+* test coverage
+* code refactoring
+* HTML/CSS frameworks
+    * [Bootstrap](https://getbootstrap.com/)
+    * [Bulma](https://bulma.io/)
+
+
+* Nimrod Dushnik Shamir
+* Meira Barenholtz
+
 ### Assignment (day 7)
 
 ## Day 8

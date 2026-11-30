@@ -1,3 +1,4 @@
+Create a glossary, a shared vocabulary
 
 
 STUDENTS: demo your project(s) you work.
