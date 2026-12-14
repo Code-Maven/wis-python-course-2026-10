@@ -250,11 +250,41 @@ Dead-line: 2026.12.01 12:00
 * Nimrod Dushnik Shamir
 * Meira Barenholtz
 
-### Assignment (day 7)
+### No Assignment (day 7)
 
 ## Day 8
 
+* We talked about the project
+* Security of AI
+* RAM memory / CPU / CPU cores / GPU / hard disk (ssd) / cache
+* [Open Claw](https://openclaw.ai/)
+* Cyclomatic complexity
+* `git status`
+* `git log`
+* `git checkout SHA`
+* `git checkout main`
+* `git stash`
+* `git stash list`
+* `git stash pop`
+* `git diff`
+* `git diff --color-words`
+* `git diff --color-words=.`
+
+
+* Joseph Borenstein
+* Kseniya Bourgart
+* Shiraz Nir Halber
+
+
 ### Assignment (day 8)
+
+* Create a separate repository
+* Describe your project in the README.md and ask the AI to generate the code based on the README.md
+* Iterate till you are satisfied.
+* Ask one or two fellow students to review the application just based on the information in the repository. If they have question the can as by opening an Issue. Answer them and then also update the project so the next person won't need to ask this.
+* Open an issue on our repository with the link to the project repo and mentione the reviewers using the `@` syntax.
+
+Dead-line: 2026.12.20 12:00
 
 ## Day 9
 
