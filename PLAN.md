@@ -27,4 +27,5 @@ STUDENTS: demo your project(s) you work.
 
 
 
+How to write a "good" prompt, and what the specific capabilities of different AI engines are—for instance, when to use ChatGPT versus Gemini.
 
