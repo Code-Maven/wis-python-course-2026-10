@@ -249,6 +249,7 @@ Dead-line: 2026.12.01 12:00
 
 * Nimrod Dushnik Shamir
 * Meira Barenholtz
+* Adi Yerushalmi
 
 ### No Assignment (day 7)
 
@@ -282,13 +283,37 @@ Dead-line: 2026.12.01 12:00
 * Describe your project in the README.md and ask the AI to generate the code based on the README.md
 * Iterate till you are satisfied.
 * Ask one or two fellow students to review the application just based on the information in the repository. If they have question the can as by opening an Issue. Answer them and then also update the project so the next person won't need to ask this.
-* Open an issue on our repository with the link to the project repo and mentione the reviewers using the `@` syntax.
+* Open an issue on our repository with the link to the project repo and mention the reviewers using the `@` syntax.
 
 Dead-line: 2026.12.20 12:00
 
 ## Day 9
 
+* Maya Baranovitch Malka
+* Noa Sofer Sali
+* Daniel Gordon Levitan
+* Oshrit Geller
+* Shai Kiriati
+* Liora Meyer
+
+---
+
+* Databases - SQLite
+* Authentication
+* Authorization
+* Keeping history of changes
+* https://live.code-maven.com/
+* https://python.code-maven.com/powering-up-django-development-with-claude-code
+
+* Demo project building desktop calculator using onsite GitHub co-pilot (originally called demo23) https://github.com/szabgab/wis-python-course-2026-10-demo
+
 ### Assignment (day 9)
+
+* Continute building your end-of-semester project.
+* Ask for 2 more students to check your application.
+* Open an issue on our repository with the link to the project repo and mention the reviewers using the `@` syntax.
+
+Dead-line: 2026.12.27 12:00
 
 ## Day 10
 
