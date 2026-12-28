@@ -318,3 +318,7 @@ Dead-line: 2026.12.27 12:00
 ## Day 10
 
 ### Assignment (day 10)
+
+
+Project dead-line: 2027.01.14 12:00
+
